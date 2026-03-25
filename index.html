@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kishan Kumar | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-900 min-h-screen text-slate-100 selection:bg-indigo-500 selection:text-white">
+
+    <nav class="fixed w-full top-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-5 py-4 flex justify-between items-center">
+            <h1
+                class="text-2xl font-bold bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent cursor-pointer">
+                &lt;Kishan /&gt;
+            </h1>
+            <div class="hidden md:flex gap-6 font-medium text-slate-300">
+                <a href="#about" class="hover:text-indigo-400 transition-colors">About</a>
+                <a href="#skills" class="hover:text-indigo-400 transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-indigo-400 transition-colors">Projects</a>
+                <a href="#education" class="hover:text-indigo-400 transition-colors">Education</a>
+                <a href="#contact" class="hover:text-indigo-400 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="about"
+        class="pt-32 pb-20 px-5 max-w-6xl mx-auto flex flex-col items-center text-center min-h-[80vh] justify-center">
+        <div data-aos="zoom-in"
+            class="w-40 h-40 md:w-48 md:h-48 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 p-1 mb-8 shadow-2xl shadow-indigo-500/20">
+            <div class="w-full h-full bg-slate-800 rounded-full overflow-hidden flex items-center justify-center">
+                <img src="./src/static/profile.jpeg" alt="Kishan Kumar" class="w-full h-full object-cover">
+            </div>
+        </div>
+
+        <h2 data-aos="fade-up" class="text-5xl md:text-7xl font-extrabold tracking-tight">
+            Hi, I'm <span class="text-indigo-400">Kishan Kumar</span>
+        </h2>
+
+        <p data-aos="fade-up" data-aos-delay="100" class="mt-6 text-xl md:text-2xl text-slate-400 max-w-2xl">
+            B.Tech CSE Student at Lovely Professional University. A versatile developer passionate about Software
+            Engineering, GenAI, and Full Stack Development.
+        </p>
+
+        <div data-aos="fade-up" data-aos-delay="200" class="mt-10 flex gap-4">
+            <a href="#projects"
+                class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3 rounded-full font-medium transition-all shadow-lg shadow-indigo-500/30">
+                View Projects
+            </a>
+            <div class="relative">
+                <button id="cvMenuBtn"
+                    class="bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 px-8 py-3 rounded-full font-medium transition-all flex items-center gap-2">
+                    Download CV
+                    <i data-lucide="chevron-down" class="w-5 h-5 transition-transform" id="chevronIcon"></i>
+                </button>
+                <div id="cvDropdown"
+                    class="hidden absolute top-full mt-2 bg-slate-800 border border-slate-700 rounded-lg shadow-lg z-10 w-56">
+                    <a href="/resume.pdf" download="resume.pdf"
+                        class="block px-4 py-3 hover:bg-slate-700 text-white transition-colors rounded-t-lg border-b border-slate-700">
+                        📄 General Resume
+                    </a>
+                    <a href="./src/static/placement cv.pdf" download="placement-cv.pdf"
+                        class="block px-4 py-3 hover:bg-slate-700 text-white transition-colors rounded-b-lg">
+                        🎯 Placement CV
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 bg-slate-800/50">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold">Technical Arsenal</h2>
+                <div class="w-20 h-1 bg-indigo-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div data-aos="fade-up" data-aos-delay="100"
+                    class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-indigo-500/50 transition-colors">
+                    <i data-lucide="terminal" class="w-10 h-10 text-emerald-400 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-4">Programming Languages</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">C++</span>
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">Python</span>
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">Java</span>
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">TypeScript</span>
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">JavaScript</span>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="200"
+                    class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-indigo-500/50 transition-colors">
+                    <i data-lucide="layout" class="w-10 h-10 text-indigo-400 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-4">Web & Frameworks</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">React.js</span>
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">Node.js</span>
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">Spring
+                            Boot</span>
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">Django</span>
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">Flask</span>
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">GenAI</span>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="300"
+                    class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-indigo-500/50 transition-colors">
+                    <i data-lucide="database" class="w-10 h-10 text-purple-400 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-4">Tools & Soft Skills</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">Git/GitHub</span>
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">VS
+                            Code</span>
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">Postman</span>
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">API
+                            Integration</span>
+                        <span
+                            class="bg-slate-900 text-slate-300 px-3 py-1 rounded-md text-sm border border-slate-700">Leadership</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold">Featured Projects</h2>
+                <div class="w-20 h-1 bg-indigo-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div data-aos="fade-up"
+                    class="bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 flex flex-col hover:-translate-y-2 transition-transform duration-300">
+                    <div class="p-6 flex-1 flex flex-col">
+                        <i data-lucide="code-2" class="w-10 h-10 text-indigo-400 mb-4"></i>
+                        <h3 class="text-xl font-bold text-white mb-2">Health Scanner AI</h3>
+                        <p class="text-slate-400 text-sm mb-4 flex-1">
+                            AI-driven platform analyzing user biometric data to curate bespoke nutrition plans.
+                            Integrated external health APIs to streamline data processing workflows.
+                        </p>
+                        <div class="flex gap-2 mb-4 flex-wrap">
+                            <span
+                                class="text-xs font-medium text-indigo-400 bg-indigo-400/10 px-2 py-1 rounded">Node.js</span>
+                            <span
+                                class="text-xs font-medium text-indigo-400 bg-indigo-400/10 px-2 py-1 rounded">MongoDB</span>
+                            <span
+                                class="text-xs font-medium text-indigo-400 bg-indigo-400/10 px-2 py-1 rounded">TypeScript</span>
+                        </div>
+                        <div class="flex gap-4 pt-4 border-t border-slate-700">
+                            <a href="https://helath-scanner-ai.onrender.com/" target="_blank" rel="noopener noreferrer"
+                                class="flex items-center gap-2 text-sm hover:text-indigo-400 transition-colors"><i
+                                    data-lucide="external-link" class="w-4 h-4"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="100"
+                    class="bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 flex flex-col hover:-translate-y-2 transition-transform duration-300">
+                    <div class="p-6 flex-1 flex flex-col">
+                        <i data-lucide="layout" class="w-10 h-10 text-emerald-400 mb-4"></i>
+                        <h3 class="text-xl font-bold text-white mb-2">Crop Monitoring Platform</h3>
+                        <p class="text-slate-400 text-sm mb-4 flex-1">
+                            Developed a web-based platform to help farmers monitor crop growth and field conditions.
+                            Created backend modules in PHP to manage crop records with MySQL.
+                        </p>
+                        <div class="flex gap-2 mb-4 flex-wrap">
+                            <span
+                                class="text-xs font-medium text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded">PHP</span>
+                            <span
+                                class="text-xs font-medium text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded">MySQL</span>
+                            <span
+                                class="text-xs font-medium text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded">HTML/JS</span>
+                        </div>
+                        <div class="flex gap-4 pt-4 border-t border-slate-700">
+                            <a href="https://ai-crop-analyzer-1.onrender.com" target="_blank" rel="noopener noreferrer"
+                                class="flex items-center gap-2 text-sm hover:text-emerald-400 transition-colors"><i
+                                    data-lucide="external-link" class="w-4 h-4"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="200"
+                    class="bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 flex flex-col hover:-translate-y-2 transition-transform duration-300">
+                    <div class="p-6 flex-1 flex flex-col">
+                        <i data-lucide="terminal" class="w-10 h-10 text-purple-400 mb-4"></i>
+                        <h3 class="text-xl font-bold text-white mb-2">CPU Job Simulator</h3>
+                        <p class="text-slate-400 text-sm mb-4 flex-1">
+                            Built a simulator implementing major CPU scheduling algorithms: FCFS, SJF, Round Robin.
+                            Designed logic to calculate metrics and added Gantt chart visualizations.
+                        </p>
+                        <div class="flex gap-2 mb-4 flex-wrap">
+                            <span
+                                class="text-xs font-medium text-purple-400 bg-purple-400/10 px-2 py-1 rounded">Python</span>
+                            <span
+                                class="text-xs font-medium text-purple-400 bg-purple-400/10 px-2 py-1 rounded">DSA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="py-20 bg-slate-800/50">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold">Education & Training</h2>
+                <div class="w-20 h-1 bg-indigo-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                <div data-aos="fade-right">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center gap-2"><i data-lucide="graduation-cap"
+                            class="text-indigo-400"></i> Academics</h3>
+                    <div class="space-y-6 border-l-2 border-slate-700 ml-3 pl-6">
+                        <div class="relative">
+                            <div class="absolute w-4 h-4 bg-indigo-500 rounded-full -left-[31px] top-1"></div>
+                            <h4 class="text-lg font-bold">B.Tech in Computer Science and Engineering</h4>
+                            <p class="text-indigo-400 font-medium">Lovely Professional University, Punjab</p>
+                            <p class="text-slate-400 text-sm">Aug 2023 - Present | CGPA: 5.68</p>
+                        </div>
+                        <div class="relative">
+                            <div class="absolute w-4 h-4 bg-slate-600 rounded-full -left-[31px] top-1"></div>
+                            <h4 class="text-lg font-bold">Intermediate (12th)</h4>
+                            <p class="text-slate-300 font-medium">Indian Public School | Purnia, Bihar</p>
+                            <p class="text-slate-400 text-sm">Apr 2021 - Mar 2022 | Percentage: 68%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-aos="fade-left">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center gap-2"><i data-lucide="briefcase"
+                            class="text-emerald-400"></i> Training & Achievements</h3>
+                    <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 mb-6">
+                        <h4 class="text-lg font-bold text-white">DSA Training (C++)</h4>
+                        <p class="text-emerald-400 font-medium text-sm mb-2">Lovely Professional University | Jun - Jul
+                            2025</p>
+                        <p class="text-slate-400 text-sm mb-4">Mastered core concepts like arrays, linked lists, trees,
+                            and
+                            graphs.</p>
+                        <img src="./src/static/dsa.png" alt="DSA Certificate"
+                            class="w-full h-auto rounded-lg border border-slate-600 shadow-lg" />
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 flex items-start gap-4">
+                            <i data-lucide="award" class="text-yellow-500 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <h4 class="font-bold">Hackathon Finalist</h4>
+                                <p class="text-slate-400 text-sm mb-3">Selected as a finalist out of 50+ Teams for
+                                    building a
+                                    Best Prototype.</p>
+                                <img src="./src/static/trainning.png" alt="Hackathon Certificate"
+                                    class="w-full h-auto rounded-lg border border-slate-600 shadow-lg" />
+                            </div>
+                        </div>
+                        <div class="flex gap-2 mt-4">
+                            <span
+                                class="bg-slate-900 px-3 py-2 border border-slate-700 rounded text-sm text-slate-300">🏅
+                                AI/ML (Udemy)</span>
+                            <span
+                                class="bg-slate-900 px-3 py-2 border border-slate-700 rounded text-sm text-slate-300">🏅
+                                DevOps (Udemy)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 text-center">
+        <div class="max-w-4xl mx-auto px-5" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Let's Connect</h2>
+            <p class="text-slate-400 mb-10">I'm currently looking for new opportunities. Let's get in touch!</p>
+
+            <div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+                <a href="mailto:bhimakumar926279@gmail.com"
+                    class="flex items-center gap-3 bg-indigo-600 px-6 py-4 rounded-xl hover:bg-indigo-700 transition-all text-white">
+                    <i data-lucide="mail"></i> bhimakumar926279@gmail.com
+                </a>
+                <a href="tel:+918789610886"
+                    class="flex items-center gap-3 bg-slate-800 border border-slate-700 px-6 py-4 rounded-xl hover:border-emerald-500 transition-all">
+                    <i data-lucide="phone"></i> +91-8789610886
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 text-center text-slate-500 border-t border-slate-800">
+        <p>© 2026 Kishan Kumar. Built with Flask & Tailwind.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        lucide.createIcons();
+        AOS.init({ duration: 800, once: true });
+
+        // CV Menu Toggle
+        const cvMenuBtn = document.getElementById('cvMenuBtn');
+        const cvDropdown = document.getElementById('cvDropdown');
+        const chevronIcon = document.getElementById('chevronIcon');
+
+        cvMenuBtn.addEventListener('click', () => {
+            cvDropdown.classList.toggle('hidden');
+            chevronIcon.style.transform = cvDropdown.classList.contains('hidden') ? 'rotate(0deg)' : 'rotate(180deg)';
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!cvMenuBtn.contains(e.target) && !cvDropdown.contains(e.target)) {
+                cvDropdown.classList.add('hidden');
+                chevronIcon.style.transform = 'rotate(0deg)';
+            }
+        });
+
+        // Close dropdown when selecting an option
+        document.querySelectorAll('#cvDropdown a').forEach(link => {
+            link.addEventListener('click', () => {
+                cvDropdown.classList.add('hidden');
+                chevronIcon.style.transform = 'rotate(0deg)';
+            });
+        });
+    </script>
+</body>
+
+</html>
